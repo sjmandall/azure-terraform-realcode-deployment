@@ -1,17 +1,30 @@
-# App
+# Node / Next.js
 realcode/node_modules/
 realcode/.next/
 realcode/.env
 
 # Terraform
-terraform/.terraform/
-terraform/terraform.tfstate*
-terraform/*.tfvars
-terraform.tfstate
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+crash.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
 
 # Logs
 *.log
 
+# Environment files
+.env
+.env.*
+
+# VS Code
+.vscode/
+
 # OS
 .DS_Store
 Thumbs.db
+gti
